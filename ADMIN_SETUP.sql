@@ -1,6 +1,6 @@
 -- Jalankan hanya jika Anda ingin memastikan akun karyawan pertama menjadi admin.
 -- Ganti email dengan email perusahaan Anda setelah akun tersebut diundang dan berhasil login.
--- UPDATE public.profiles SET role='admin' WHERE id=(SELECT id FROM auth.users WHERE email='admin@perusahaan.co.id');
+-- UPDATE public.profiles SET role='admin' WHERE id=(SELECT id FROM auth.users WHERE email='ekos.futaba@gmail.com');
 --
 -- Penting:
 -- 1. Supabase > Authentication > Settings: nonaktifkan Allow new users to sign up (invite-only).
