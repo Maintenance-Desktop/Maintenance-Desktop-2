@@ -1,4 +1,4 @@
-const cfg=window.MAINTENA_CONFIG||{};
+const cfg=window.MAINTENANCE_CONFIG||{};
 const sb=window.supabase.createClient(cfg.SUPABASE_URL,cfg.SUPABASE_ANON_KEY);
 let user=null, profile=null, assets=[], orders=[], schedules=[], parts=[], movements=[];
 const $=id=>document.getElementById(id);
