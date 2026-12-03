@@ -118,4 +118,4 @@ create policy maintena_storage_insert on storage.objects for insert to authentic
 create policy maintena_storage_delete on storage.objects for delete to authenticated using (bucket_id='maintena-wo' and public.is_manager());
 
 -- IMPORTANT: after inviting the first employee, promote that account to admin manually:
--- update public.profiles set role='admin' where id=(select id from auth.users where email='admin@company.co.id');
+-- update public.profiles set role='admin' where id=(select id from auth.users where email='ekos.futaba@gmail.com');
